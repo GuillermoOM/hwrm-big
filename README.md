@@ -70,4 +70,6 @@ The reader (`src/BigArchive.cpp`, `src/VFS.cpp`) is the archive layer of the hwr
 alone. One retail file (`ship/hgn_scout/hgn_scout.hod` from `HW2Ships.big`) was extracted with this tool and with an independent
 Python reader and compared: the bytes are identical.
 
+Released under the [MIT License](LICENSE).
+
 Homeworld is a trademark of its owners. This project is not affiliated with them.
